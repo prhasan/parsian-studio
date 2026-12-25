@@ -58,6 +58,12 @@ sample.
 ASP.NET Core 8 · MVC views · SVG generated server-side · JSON dataset · RTL Persian UI
 · Vazirmatn typeface.
 
+## Status
+
+- **Stage:** in active development. The design rules and acceptance criteria are stable ([`docs/acceptance.md`](docs/acceptance.md)); the application keeps evolving.
+- **Public demo:** runs on generated sample data only.
+- **Source:** private. This repository holds the design documentation.
+
 ## Repository
 
 This repository documents the design and the model. The application source, the
